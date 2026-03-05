@@ -21,7 +21,7 @@ app.use('/uploads', express.static('uploads'));
 /* =======================
    🔥 MONGODB CONNECTION
 ======================= */
-const MONGO_URI = "mongodb+srv://hemanthkumarraju2006:Hk%402026%23SecureDB%21@cluster0.nzie0h1.mongodb.net/productDB?retryWrites=true&w=majority";
+const MONGO_URI = "your-database_login";
 
 mongoose.connect(MONGO_URI)
   .then(() => console.log("✅ MongoDB Connected"))
